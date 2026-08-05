@@ -1,6 +1,6 @@
-// import {Router} from "express";
+import {Router} from "express";
 
-// const router = Router();
+const router = Router();
 
 // //Todos los amigos de un usuario
 // router.get("/");
@@ -10,4 +10,4 @@
 // //Eliminar amistad
 // router.delete("/:id")
 
-// export default router;
+export default router;
